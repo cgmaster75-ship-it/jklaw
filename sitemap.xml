@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.jklawadvisor.com/</loc><priority>1.0</priority></url>
+  <url><loc>https://www.jklawadvisor.com/services</loc><priority>0.9</priority></url>
+  <url><loc>https://www.jklawadvisor.com/blog</loc><priority>0.9</priority></url>
+  <url><loc>https://www.jklawadvisor.com/contact</loc><priority>0.8</priority></url>
+
+  <url><loc>https://www.jklawadvisor.com/services/corporate/corp-register</loc><priority>0.8</priority></url>
+  <url><loc>https://www.jklawadvisor.com/services/corporate/trademark</loc><priority>0.8</priority></url>
+  <url><loc>https://www.jklawadvisor.com/services/corporate/corp-change</loc><priority>0.8</priority></url>
+  
+  <url><loc>https://www.jklawadvisor.com/services/litigation/probate</loc><priority>0.8</priority></url>
+  <url><loc>https://www.jklawadvisor.com/services/litigation/family</loc><priority>0.8</priority></url>
+  <url><loc>https://www.jklawadvisor.com/services/litigation/civil</loc><priority>0.8</priority></url>
+  <url><loc>https://www.jklawadvisor.com/services/litigation/criminal</loc><priority>0.8</priority></url>
+
+  <url><loc>https://www.jklawadvisor.com/services/contracts/draft-contract</loc><priority>0.8</priority></url>
+  <url><loc>https://www.jklawadvisor.com/services/contracts/translate-contract</loc><priority>0.8</priority></url>
+  <url><loc>https://www.jklawadvisor.com/services/contracts/make-contract</loc><priority>0.8</priority></url>
+
+  <url><loc>https://www.jklawadvisor.com/services/visa/work-permit</loc><priority>0.8</priority></url>
+  <url><loc>https://www.jklawadvisor.com/services/visa/visa-service</loc><priority>0.8</priority></url>
+
+  <url><loc>https://www.jklawadvisor.com/services/pdpa/pdpa-consult</loc><priority>0.8</priority></url>
+  <url><loc>https://www.jklawadvisor.com/services/pdpa/dpo-outsource</loc><priority>0.8</priority></url>
+
+  <url><loc>https://www.jklawadvisor.com/services/notary/certify-doc</loc><priority>0.8</priority></url>
+  <url><loc>https://www.jklawadvisor.com/services/notary/notary-attorney</loc><priority>0.8</priority></url>
+
+  <url><loc>https://www.jklawadvisor.com/blog/1</loc><priority>0.6</priority></url>
+  <url><loc>https://www.jklawadvisor.com/blog/2</loc><priority>0.6</priority></url>
+  <url><loc>https://www.jklawadvisor.com/blog/3</loc><priority>0.6</priority></url>
+  <url><loc>https://www.jklawadvisor.com/blog/4</loc><priority>0.6</priority></url>
+  <url><loc>https://www.jklawadvisor.com/blog/5</loc><priority>0.6</priority></url>
+  <url><loc>https://www.jklawadvisor.com/blog/6</loc><priority>0.6</priority></url>
+  <url><loc>https://www.jklawadvisor.com/blog/7</loc><priority>0.6</priority></url>
+  <url><loc>https://www.jklawadvisor.com/blog/8</loc><priority>0.6</priority></url>
+  <url><loc>https://www.jklawadvisor.com/blog/9</loc><priority>0.6</priority></url>
+  <url><loc>https://www.jklawadvisor.com/blog/10</loc><priority>0.6</priority></url>
+  <url><loc>https://www.jklawadvisor.com/blog/11</loc><priority>0.6</priority></url>
+  <url><loc>https://www.jklawadvisor.com/blog/12</loc><priority>0.6</priority></url>
+  <url><loc>https://www.jklawadvisor.com/blog/13</loc><priority>0.6</priority></url>
+  <url><loc>https://www.jklawadvisor.com/blog/14</loc><priority>0.6</priority></url>
+  <url><loc>https://www.jklawadvisor.com/blog/15</loc><priority>0.6</priority></url>
+</urlset>
